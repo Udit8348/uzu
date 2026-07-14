@@ -81,4 +81,8 @@ impl EncodingTrait for Encoding {
     fn tokenizer(&self) -> Option<&Tokenizer> {
         dispatch!(infallible self, tokenizer)
     }
+
+    fn supports_tool_calls(&self) -> bool {
+        dispatch!(infallible self, supports_tool_calls)
+    }
 }
